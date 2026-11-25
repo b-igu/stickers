@@ -1390,5 +1390,74 @@
             "eu_sabo",
             "meme"
         ]
+    },
+    "meme_nazare_tedesco": {
+        "url": "https://i.kym-cdn.com/photos/images/original/002/054/706/b20.gif",
+        "tags": [
+            "nazare_tedesco",
+            "pensando",
+            "confuso",
+            "meme"
+        ]
+    },
+    "meme_monica_ata": {
+        "url": "https://i.kym-cdn.com/photos/images/original/002/467/717/b81.jpg",
+        "tags": [
+            "monica",
+            "ata",
+            "meme"
+        ]
+    },
+    "meme_monica_ata_misericuerdia": {
+        "url": "https://i.kym-cdn.com/photos/images/original/002/467/722/ae1.jpg",
+        "tags": [
+            "monica",
+            "ata",
+            "meme"
+        ]
+    },
+    "meme_monica_ata_conspirei": {
+        "url": "https://i.kym-cdn.com/photos/images/original/002/467/727/5b5.jpg",
+        "tags": [
+            "monica",
+            "ata",
+            "meme"
+        ]
+    },
+    "meme_brazil_mentioned": {
+        "url": "https://i.kym-cdn.com/photos/images/original/002/523/987/a99.jpg",
+        "tags": [
+            "meme"
+        ]
+    },
+    "meme_padre_marcelo_horse_tudo_posso": {
+        "url": "https://i.kym-cdn.com/photos/images/original/002/549/672/1be.jpg",
+        "tags": [
+            "padre",
+            "marcelo_horse",
+            "meme"
+        ]
+    },
+    "meme_gato_busco_sex0": {
+        "url": "https://i.kym-cdn.com/photos/images/original/002/618/802/32a.jpg",
+        "tags": [
+            "gato",
+            "meme"
+        ]
+    },
+    "meme_tai_lung_olhando_computador": {
+        "url": "https://i.kym-cdn.com/photos/images/original/002/628/367/503",
+        "tags": [
+            "kung_fu_panda",
+            "tai_lung",
+            "meme"
+        ]
+    },
+    "meme_neymar_olhando_trofeu_copa": {
+        "url": "https://i.kym-cdn.com/photos/images/original/003/067/620/2dc.jpg",
+        "tags": [
+            "neymar",
+            "meme"
+        ]
     }
 }
